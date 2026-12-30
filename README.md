@@ -32,3 +32,5 @@ For brand-use questions, use the contact listed on the project website.
 ## Staking development
 
 The JACK staking platform is in Base Sepolia testing with fake tokens. The staking contract is under review before a launch with real JACK.
+
+[See the five staking NFT missions and artwork backup](staking/).
